@@ -1,0 +1,178 @@
+[
+  {
+    "id": "beijing",
+    "name": "北京",
+    "province": "北京市",
+    "latitude": 39.9042,
+    "longitude": 116.4074,
+    "description": "中国首都，历史文化名城，拥有故宫、长城等众多名胜古迹。"
+  },
+  {
+    "id": "shanghai",
+    "name": "上海",
+    "province": "上海市",
+    "latitude": 31.2304,
+    "longitude": 121.4737,
+    "description": "国际化大都市，外滩与陆家嘴隔江相望，金融与航运中心。"
+  },
+  {
+    "id": "guangzhou",
+    "name": "广州",
+    "province": "广东省",
+    "latitude": 23.1291,
+    "longitude": 113.2644,
+    "description": "岭南文化中心，四季常绿，粤菜与早茶闻名天下。"
+  },
+  {
+    "id": "shenzhen",
+    "name": "深圳",
+    "province": "广东省",
+    "latitude": 22.5431,
+    "longitude": 114.0579,
+    "description": "中国首个经济特区，现代化滨海城市，创新科技之都。"
+  },
+  {
+    "id": "chengdu",
+    "name": "成都",
+    "province": "四川省",
+    "latitude": 30.5728,
+    "longitude": 104.0668,
+    "description": "天府之国，休闲之都，大熊猫的故乡。"
+  },
+  {
+    "id": "hangzhou",
+    "name": "杭州",
+    "province": "浙江省",
+    "latitude": 30.2741,
+    "longitude": 120.1551,
+    "description": "上有天堂，下有苏杭，西湖美景与数字经济交相辉映。"
+  },
+  {
+    "id": "wuhan",
+    "name": "武汉",
+    "province": "湖北省",
+    "latitude": 30.5928,
+    "longitude": 114.3055,
+    "description": "九省通衢，长江与汉江在此交汇，黄鹤楼闻名中外。"
+  },
+  {
+    "id": "xian",
+    "name": "西安",
+    "province": "陕西省",
+    "latitude": 34.3416,
+    "longitude": 108.9398,
+    "description": "十三朝古都，兵马俑与古城墙见证千年历史。"
+  },
+  {
+    "id": "nanjing",
+    "name": "南京",
+    "province": "江苏省",
+    "latitude": 32.0603,
+    "longitude": 118.7969,
+    "description": "六朝古都，钟山风雨，秦淮灯影，历史文化底蕴深厚。"
+  },
+  {
+    "id": "chongqing",
+    "name": "重庆",
+    "province": "重庆市",
+    "latitude": 29.5630,
+    "longitude": 106.5516,
+    "description": "山城、雾都，火锅与夜景闻名，长江上游经济中心。"
+  },
+  {
+    "id": "tianjin",
+    "name": "天津",
+    "province": "天津市",
+    "latitude": 39.3434,
+    "longitude": 117.3616,
+    "description": "海河之畔的北方港口城市，相声之乡，中西合璧。"
+  },
+  {
+    "id": "suzhou",
+    "name": "苏州",
+    "province": "江苏省",
+    "latitude": 31.2989,
+    "longitude": 120.5853,
+    "description": "园林之城，小桥流水，丝绸之府，江南水乡代表。"
+  },
+  {
+    "id": "changsha",
+    "name": "长沙",
+    "province": "湖南省",
+    "latitude": 28.2282,
+    "longitude": 112.9388,
+    "description": "湘江之滨，橘子洲头，娱乐与美食之城。"
+  },
+  {
+    "id": "zhengzhou",
+    "name": "郑州",
+    "province": "河南省",
+    "latitude": 34.7466,
+    "longitude": 113.6254,
+    "description": "中原腹地，全国重要交通枢纽，商代古都。"
+  },
+  {
+    "id": "qingdao",
+    "name": "青岛",
+    "province": "山东省",
+    "latitude": 36.0671,
+    "longitude": 120.3826,
+    "description": "红瓦绿树，碧海蓝天，啤酒之城，滨海度假胜地。"
+  },
+  {
+    "id": "dalian",
+    "name": "大连",
+    "province": "辽宁省",
+    "latitude": 38.9140,
+    "longitude": 121.6147,
+    "description": "浪漫滨城，三面环海，气候宜人，广场与海岸线优美。"
+  },
+  {
+    "id": "xiamen",
+    "name": "厦门",
+    "province": "福建省",
+    "latitude": 24.4798,
+    "longitude": 118.0894,
+    "description": "海上花园，鼓浪屿琴声悠扬，闽南风情浓郁。"
+  },
+  {
+    "id": "kunming",
+    "name": "昆明",
+    "province": "云南省",
+    "latitude": 25.0389,
+    "longitude": 102.7183,
+    "description": "春城无处不飞花，四季如春，滇池与石林相伴。"
+  },
+  {
+    "id": "harbin",
+    "name": "哈尔滨",
+    "province": "黑龙江省",
+    "latitude": 45.8038,
+    "longitude": 126.5350,
+    "description": "冰城夏都，欧陆风情与冰雪文化交融，冬季冰雪节闻名。"
+  },
+  {
+    "id": "urumqi",
+    "name": "乌鲁木齐",
+    "province": "新疆维吾尔自治区",
+    "latitude": 43.8256,
+    "longitude": 87.6168,
+    "description": "亚欧大陆腹地，天山脚下的歌舞之乡，瓜果飘香。"
+  },
+  {
+    "id": "lhasa",
+    "name": "拉萨",
+    "province": "西藏自治区",
+    "latitude": 29.6520,
+    "longitude": 91.1721,
+    "description": "日光城，布达拉宫巍峨壮丽，高原风光圣洁纯净。"
+  },
+  {
+    "id": "sanya",
+    "name": "三亚",
+    "province": "海南省",
+    "latitude": 18.2528,
+    "longitude": 109.5119,
+    "description": "热带滨海旅游城市，椰风海韵，碧海银沙，四季温暖。"
+  }
+]
